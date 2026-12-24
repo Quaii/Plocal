@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "filename": "IconYellow-light.png",
+   "idiom": "universal",
+   "platform": "ios",
+   "size": "1024x1024"
+  },
+  {
+   "filename": "IconYellow-dark.png",
+   "idiom": "universal",
+   "platform": "ios",
+   "size": "1024x1024",
+   "appearances": [
+    {
+     "appearance": "luminosity",
+     "value": "dark"
+    }
+   ]
+  },
+  {
+   "filename": "IconYellow-tinted.png",
+   "idiom": "universal",
+   "platform": "ios",
+   "size": "1024x1024",
+   "appearances": [
+    {
+     "appearance": "luminosity",
+     "value": "tinted"
+    }
+   ]
+  }
+ ],
+ "info": {
+  "author": "xcode",
+  "version": 1
+ }
+}

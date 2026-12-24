@@ -1,0 +1,219 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSBluetoothAlwaysUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتصل بالمسجّل للتحكم فيه ونقل تسجيلاته."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbindet sich mit deinem Rekorder, um ihn zu steuern und seine Aufnahmen zu kopieren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connects to your recorder to control it and copy its recordings."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se conecta a tu grabadora para controlarla y copiar sus grabaciones."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se connecte à votre enregistreur pour le contrôler et copier ses enregistrements."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レコーダーに接続して操作し、録音をコピーします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "녹음기에 연결하여 제어하고 녹음을 복사합니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Łączy się z dyktafonem, aby nim sterować i kopiować nagrania."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conecta ao seu gravador para controlá-lo e copiar as gravações."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключается к диктофону, чтобы управлять им и копировать записи."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接你的录音机，以便控制它并拷贝录音。"
+          }
+        }
+      }
+    },
+    "NSLocalNetworkUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يصل إلى المسجّل عبر شبكة Wi-Fi الخاصة به، وإلى جهاز Mac الخاص بك، وإلى خادم ذكاء اصطناعي إن أعددته."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erreicht deinen Rekorder über sein WLAN, deinen eigenen Mac und einen KI-Server, falls du einen eingerichtet hast."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reaches your recorder over its Wi-Fi, your own Mac, and an AI server if you set one up."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permite llegar a tu grabadora por su Wi-Fi, a tu Mac y a un servidor de IA si has configurado uno."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permet de joindre votre enregistreur par son Wi-Fi, votre Mac et un serveur d’IA si vous en avez configuré un."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レコーダーのWi-Fi、自分のMac、設定したAIサーバに接続します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "녹음기의 Wi-Fi, 사용자의 Mac, 그리고 설정한 AI 서버에 연결합니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Łączy się z dyktafonem przez jego Wi-Fi, z Twoim Makiem oraz z serwerem AI, jeśli go skonfigurujesz."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acessa seu gravador pelo Wi-Fi dele, seu próprio Mac e um servidor de IA, se você configurou um."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нужен для связи с диктофоном по его Wi-Fi, с вашим Mac и с сервером ИИ, если вы его настроили."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于通过 Wi-Fi 连接录音机、你自己的 Mac，以及你设置的 AI 服务器。"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يسجّل باستخدام iPhone عندما تبدأ ذلك، ويحوّل السؤال المُملى إلى نص، ويتعلّم صوتك إن أردت."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimmt mit deinem iPhone auf, wenn du es startest, macht aus einer diktierten Frage Text und lernt auf Wunsch deine Stimme."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Records with your iPhone when you start it, turns a dictated question into text, and learns your voice if you want."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Graba con tu iPhone cuando tú lo inicias, convierte en texto una pregunta dictada y aprende tu voz si quieres."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistre avec votre iPhone quand vous le lancez, transforme une question dictée en texte et apprend votre voix si vous le souhaitez."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開始したときにiPhoneで録音し、音声入力した質問を文字にし、希望すれば声を覚えます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용자가 시작하면 iPhone으로 녹음하고, 받아쓴 질문을 텍스트로 바꾸며, 원하면 목소리를 학습합니다."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nagrywa iPhone'em, gdy to włączysz, zamienia podyktowane pytanie w tekst i uczy się twojego głosu, jeśli chcesz."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grava com o iPhone quando você inicia, transforma uma pergunta ditada em texto e aprende sua voz, se você quiser."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Записывает на iPhone, когда вы это включаете, превращает продиктованный вопрос в текст и запоминает ваш голос, если вы хотите."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在你开始时用 iPhone 录音，将口述的问题转成文字，并可按你的意愿学习你的声音。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

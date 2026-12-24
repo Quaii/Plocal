@@ -1,0 +1,186 @@
+[
+ {
+  "id": "sample-standup",
+  "title": "Product standup",
+  "folder": "Work",
+  "daysAgo": 0,
+  "hour": 9,
+  "onRecorder": false,
+  "summary": "The import screen is finished and the search fix is in review. The release moves to Thursday so there is time to test long recordings.",
+  "points": [
+   "Import screen is done",
+   "Search fix is waiting for review",
+   "Release moves from Tuesday to Thursday"
+  ],
+  "tasks": [
+   "Review the search fix",
+   "Test a two hour recording",
+   "Tell support about the new release date"
+  ],
+  "duration": 22.75,
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.81,
+    "speaker": "Speaker 1",
+    "text": "Morning. The import screen is finished, I merged it last night."
+   },
+   {
+    "start": 4.26,
+    "end": 8.62,
+    "speaker": "Speaker 2",
+    "text": "Great. My search fix is ready too, it just needs a review."
+   },
+   {
+    "start": 9.07,
+    "end": 12.63,
+    "speaker": "Speaker 1",
+    "text": "I can review it today. Are we still releasing on Tuesday?"
+   },
+   {
+    "start": 13.08,
+    "end": 17.93,
+    "speaker": "Speaker 2",
+    "text": "I would rather move it to Thursday. We have not tested a two hour recording yet."
+   },
+   {
+    "start": 18.38,
+    "end": 22.3,
+    "speaker": "Speaker 1",
+    "text": "Agreed, Thursday then. I will tell support about the new date."
+   }
+  ]
+ },
+ {
+  "id": "sample-dentist",
+  "title": "Call with the dentist",
+  "folder": "Personal",
+  "daysAgo": 1,
+  "hour": 14,
+  "onRecorder": false,
+  "summary": "The check-up is booked for the ninth of January at half past eight. Bring the insurance card.",
+  "points": [
+   "Check-up on 9 January at 8:30",
+   "Bring the insurance card"
+  ],
+  "tasks": [
+   "Put the insurance card in the bag"
+  ],
+  "duration": 16.18,
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.85,
+    "speaker": "Speaker 2",
+    "text": "Good afternoon, dental practice, how can I help?"
+   },
+   {
+    "start": 4.3,
+    "end": 7.27,
+    "speaker": "Speaker 1",
+    "text": "Hi, I would like to book a check-up in January."
+   },
+   {
+    "start": 7.72,
+    "end": 10.76,
+    "speaker": "Speaker 2",
+    "text": "The ninth of January at half past eight is free."
+   },
+   {
+    "start": 11.21,
+    "end": 12.35,
+    "speaker": "Speaker 1",
+    "text": "That works for me."
+   },
+   {
+    "start": 12.8,
+    "end": 15.73,
+    "speaker": "Speaker 2",
+    "text": "Lovely. Please bring your insurance card."
+   }
+  ]
+ },
+ {
+  "id": "sample-idea",
+  "title": "Idea for the garden shed",
+  "folder": "Personal",
+  "daysAgo": 0,
+  "hour": 12,
+  "onRecorder": true,
+  "summary": "Use the shed as a small workshop. Measure the back wall first, then ask about power.",
+  "points": [
+   "Workbench along the back wall",
+   "Needs a power line"
+  ],
+  "tasks": [
+   "Measure the back wall",
+   "Ask an electrician about a power line"
+  ],
+  "duration": 11.93,
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.42,
+    "speaker": "Speaker 1",
+    "text": "Note to self. The garden shed could be a small workshop."
+   },
+   {
+    "start": 3.87,
+    "end": 7.51,
+    "speaker": "Speaker 1",
+    "text": "A workbench would fit along the back wall, but I need to measure it."
+   },
+   {
+    "start": 7.96,
+    "end": 11.48,
+    "speaker": "Speaker 1",
+    "text": "It also needs a power line, so ask an electrician."
+   }
+  ]
+ },
+ {
+  "id": "sample-budget",
+  "title": "Budget review",
+  "folder": "Work",
+  "daysAgo": 0,
+  "hour": 16,
+  "onRecorder": true,
+  "summary": "Hosting costs went up by twelve percent. The team will remove unused servers before asking for more budget.",
+  "points": [
+   "Hosting is up twelve percent",
+   "Remove unused servers first",
+   "Next review in two weeks"
+  ],
+  "tasks": [
+   "List the unused servers",
+   "Schedule the next budget review"
+  ],
+  "duration": 14.87,
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.24,
+    "speaker": "Speaker 2",
+    "text": "Hosting costs went up by twelve percent this quarter."
+   },
+   {
+    "start": 3.69,
+    "end": 7.97,
+    "speaker": "Speaker 1",
+    "text": "Before we ask for more budget, let us remove the servers nobody uses."
+   },
+   {
+    "start": 8.42,
+    "end": 11.7,
+    "speaker": "Speaker 2",
+    "text": "I will make a list. Shall we meet again in two weeks?"
+   },
+   {
+    "start": 12.15,
+    "end": 14.42,
+    "speaker": "Speaker 1",
+    "text": "Yes, please put it in the calendar."
+   }
+  ]
+ }
+]
