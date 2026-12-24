@@ -78,7 +78,28 @@ Live Activities and Dynamic Island, Liquid Glass on iOS 26, light and dark mode,
 </tr>
 </table>
 
-You can also import audio files, and share notes as text, PDF, Markdown or audio.
+Share a note as text, PDF, Markdown or audio.
+
+### Record without the recorder
+
+<table>
+<tr>
+<td valign="middle">
+
+**Swipe the Ask field to the left**, and two buttons take its place.
+
+**Record** uses the microphone of your iPhone when the Plaud isn't with you.
+
+**Add recording** brings in an audio file you already have.
+
+Both turn into notes like any other: transcript, summary, key points and tasks.
+
+</td>
+<td width="54%" align="center">
+<img src="docs/images/record.png" width="380" alt="The home page in light and dark mode with the Record and Add recording buttons at the bottom">
+</td>
+</tr>
+</table>
 
 ### Read along while you listen
 
