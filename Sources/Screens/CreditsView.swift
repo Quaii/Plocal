@@ -23,7 +23,7 @@ struct CreditsView: View {
                 credit("Simple Icons", "Simple Icons", "CC0 1.0", "https://simpleicons.org")
                 VStack(alignment: .leading, spacing: 2) {
                     Text("Pictures, videos and other icons")
-                    Text("From your own collection").font(.footnote).foregroundStyle(.secondary)
+                    Text("Belong to Plaud and other rightful owners, all rights reserved").font(.footnote).foregroundStyle(.secondary)
                 }
             } header: { Text("Icons and pictures") } footer: { Text("The logos of Soniox, Gladia, Groq, Moondream and pyannote come from their websites.") }
             SettingsSection { PageLink { LicenseTexts() } label: { Text("License texts") } } footer: {

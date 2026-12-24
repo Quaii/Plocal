@@ -21,7 +21,7 @@ settings:
     # Decrypting recordings is far too slow in an unoptimised build.
     SWIFT_OPTIMIZATION_LEVEL: "-O"
     MARKETING_VERSION: "1.0"
-    CURRENT_PROJECT_VERSION: "9"
+    CURRENT_PROJECT_VERSION: "10"
 targets:
   LocalPlaud:
     type: application

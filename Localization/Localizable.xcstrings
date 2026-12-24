@@ -6795,6 +6795,77 @@
         }
       }
     },
+    "Belong to Plaud and other rightful owners, all rights reserved" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملك لشركة Plaud ولأصحاب الحقوق الآخرين، جميع الحقوق محفوظة"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gehören Plaud und anderen Rechteinhabern, alle Rechte vorbehalten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belong to Plaud and other rightful owners, all rights reserved"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pertenecen a Plaud y a otros titulares legítimos, todos los derechos reservados"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appartiennent à Plaud et à d’autres ayants droit, tous droits réservés"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plaudおよびその他の正当な権利者に帰属します。無断転載を禁じます"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plaud 및 기타 정당한 권리자의 소유이며 모든 권리를 보유합니다"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Należą do Plaud i innych prawowitych właścicieli, wszelkie prawa zastrzeżone"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pertencem à Plaud e a outros titulares legítimos, todos os direitos reservados"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Принадлежат Plaud и другим законным правообладателям, все права защищены"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "归 Plaud 及其他合法权利人所有，保留所有权利"
+          }
+        }
+      }
+    },
     "Black and white" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -17243,77 +17314,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "免费，通过你自己的网络"
-          }
-        }
-      }
-    },
-    "From your own collection" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "من مجموعتك الخاصة"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aus deiner eigenen Sammlung"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "From your own collection"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "De tu propia colección"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "De votre propre collection"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自分のコレクションから"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "직접 모은 자료"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Z własnej kolekcji"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Da sua própria coleção"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Из вашей собственной коллекции"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "来自你自己的收藏"
           }
         }
       }
