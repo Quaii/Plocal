@@ -226,6 +226,13 @@ xcodebuild test -project LocalPlaud.xcodeproj -scheme LocalPlaud -destination 'p
 
 **Languages:** English, German, French, Spanish, Portuguese (Brazil), Polish, Russian, Arabic, Chinese (Simplified), Japanese and Korean.
 
+## Image credits
+
+> [!IMPORTANT]
+> **The pictures and videos of Plaud devices are not ours.** They belong to Plaud and their other rightful owners, who keep all rights, including copyright. They only show which recorder the app is talking to, and nobody is given permission to reuse them. Details are in [NOTICE.md](NOTICE.md).
+
+If you own something shown here and want it removed, please [open an issue](https://github.com/Quaii/Plocal/issues).
+
 ## Thanks
 
 - [plaude-archiver](https://github.com/roopen219/plaude-archiver) by roopen219 ([MIT](docs/licenses/LICENSE-plaude-archiver.txt)), which showed how the recorder talks
@@ -241,5 +248,5 @@ xcodebuild test -project LocalPlaud.xcodeproj -scheme LocalPlaud -destination 'p
 ---
 
 <div align="center">
-<sub>Plocal is an independent project. It is not made, endorsed or supported by Plaud.<br>Plaud and all other names, logos and product pictures belong to their owners.</sub>
+<sub>Plocal is an independent project. It is not made, endorsed or supported by Plaud.<br>The pictures of Plaud devices, all names and all logos belong to their rightful owners. <a href="NOTICE.md">Image credits</a></sub>
 </div>
