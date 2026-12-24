@@ -22,7 +22,7 @@ struct NoteView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 28) {
                 VStack(alignment: .leading, spacing: 12) {
-                    Text(recording.title).font(.title.bold()).fixedSize(horizontal: false, vertical: true).reads(like: recording.title)
+                    Text(recording.title.filled).font(.title.bold()).fixedSize(horizontal: false, vertical: true).reads(like: recording.title)
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 8) {
                             Chip(text: recording.date.dayLabel, icon: .calendar)
@@ -37,7 +37,7 @@ struct NoteView: View {
                 NavigationLink { TranscriptView(recording: recording) } label: { audioRow }.buttonStyle(.plain)
 
                 if let summary = recording.summary {
-                    section(tr("Summary")) { Text(summary).reads(like: summary) }
+                    section(tr("Summary")) { Text(summary.filled).reads(like: summary) }
                     ForEach(recording.sections, id: \.self) { part in
                         section(part.title) {
                             ForEach(part.items, id: \.self) { item in

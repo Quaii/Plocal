@@ -32,7 +32,7 @@ struct BulletRow: View {
         // The dot is beside the middle of the whole point, however many lines it has.
         HStack(spacing: 10) {
             Circle().fill(accent ?? .primary).frame(width: 5, height: 5).accessibilityHidden(true)
-            Text(text)
+            Text(text.filled)
         }
     }
 }

@@ -43,8 +43,6 @@ struct AskView: View {
                             .padding(.leading, 44).frame(maxWidth: .infinity, alignment: .trailing)
                         reply(turn)
                     }
-                    // Inside a chat, the next steps follow the last answer.
-                    if !turns.isEmpty, !busy, !suggestions.isEmpty { suggestionList.padding(.horizontal, -16).transition(.opacity) }
                     Color.clear.frame(height: 1).id("end")
                 }
                 .padding(.horizontal, 20).padding(.vertical, 8)
@@ -211,7 +209,8 @@ struct AskView: View {
         VStack(alignment: .leading, spacing: 10) {
             if adding { addPanel }
             else if choosing { ModelPanel(isTyping: typing) { withAnimation(.move) { choosing = false } }.transition(.unfold(from: .bottomLeading)) }
-            else if turns.isEmpty { suggestionList }
+            // Always right above the field. Inside a chat they make room for the answer while the keyboard is open.
+            else if !busy, !suggestions.isEmpty, turns.isEmpty || !typing { suggestionList.transition(.opacity) }
             if !attachments.isEmpty {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack {
@@ -227,16 +226,25 @@ struct AskView: View {
                     .padding(.horizontal, 16)
                 }
             }
-            // The question has the full width, and below it is what belongs to it.
-            VStack(alignment: .leading, spacing: 6) {
-                field.padding(.horizontal, 12).padding(.top, 12).frame(minHeight: 40, alignment: .topLeading).contentShape(.rect).onTapGesture { typing = true }
-                HStack(spacing: 4) {
-                    addButton
-                    if ModelCatalog.shared.hasProviders {
-                        ModelPill(isOpen: choosing) { withAnimation(.move) { adding = false; choosing.toggle() } }
+            Group {
+                if ModelCatalog.shared.hasProviders {
+                    // The question has the full width, and below it is what belongs to it.
+                    VStack(alignment: .leading, spacing: 6) {
+                        field.padding(.horizontal, 12).padding(.top, 12).frame(minHeight: 40, alignment: .topLeading).contentShape(.rect).onTapGesture { typing = true }
+                        HStack(spacing: 4) {
+                            addButton
+                            ModelPill(isOpen: choosing) { withAnimation(.move) { adding = false; choosing.toggle() } }
+                            Spacer(minLength: 4)
+                            sendButton
+                        }
                     }
-                    Spacer(minLength: 4)
-                    sendButton
+                } else {
+                    // Without a choice of models, one row is enough. The buttons stay at the bottom when the question gets longer.
+                    HStack(alignment: .bottom, spacing: 2) {
+                        addButton
+                        field.padding(.vertical, 11).frame(maxWidth: .infinity, minHeight: 44, alignment: .leading).contentShape(.rect).onTapGesture { typing = true }
+                        sendButton
+                    }
                 }
             }
             .buttonStyle(.plain).padding(.horizontal, 6).padding(.vertical, 5)

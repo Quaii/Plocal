@@ -99,13 +99,13 @@ struct NoteCard: View {
 
     var body: some View {
         HomeCard(limit: 330) {
-            Text(recording.title).font(.headline)
+            Text(recording.title.filled).font(.headline)
             Divider()
             Text(recording.isSample ? tr("Sample, \(recording.date.dayLabel)") : recording.date.dayLabel).font(.footnote).foregroundStyle(.secondary).monospacedDigit()
             if isAboutTasks { ForEach(recording.tasks.sorted { $0.order < $1.order }) { HomeTaskRow(task: $0) } }
-            else if let summary = recording.summary { Text(summary) }
+            else if let summary = recording.summary { Text(summary.filled) }
             else if let doing = processor.jobs[recording.key]?.label { Text(doing).foregroundStyle(.secondary) }
-            else if let first = recording.segments.first { Text(first.text) }
+            else if let first = recording.segments.first { Text(first.text.filled) }
             else { Text("Not transcribed yet, \(recording.duration.clock)").foregroundStyle(.secondary) }
             if !isAboutTasks, !recording.points.isEmpty {
                 Text("Key points").fontWeight(.semibold).padding(.top, 2)
@@ -171,7 +171,7 @@ struct HomeTaskRow: View {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
                 Image(systemName: task.done ? "checkmark.square.fill" : "square").foregroundStyle(task.done ? AnyShapeStyle(accent ?? .plain) : AnyShapeStyle(.tertiary))
                     .contentTransition(.identity)
-                Text(task.title).strikethrough(task.done).foregroundStyle(task.done ? .tertiary : .primary).multilineTextAlignment(.leading)
+                Text(task.title.filled).strikethrough(task.done).foregroundStyle(task.done ? .tertiary : .primary).multilineTextAlignment(.leading)
                     // Always as tall as the text needs, and always equally wide, so it breaks into the same lines whether done or not.
                     .fixedSize(horizontal: false, vertical: true).frame(maxWidth: .infinity, alignment: .leading)
             }
