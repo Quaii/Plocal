@@ -228,7 +228,7 @@ xcodebuild test -project LocalPlaud.xcodeproj -scheme LocalPlaud -destination 'p
 
 ## Thanks
 
-- [plaude-archiver](https://github.com/roopen219/plaude-archiver) by roopen219 ([MIT](LICENSE-plaude-archiver.txt)), which showed how the recorder talks
+- [plaude-archiver](https://github.com/roopen219/plaude-archiver) by roopen219 ([MIT](docs/licenses/LICENSE-plaude-archiver.txt)), which showed how the recorder talks
 - [FluidAudio](https://github.com/FluidInference/FluidAudio) by FluidInference (Apache 2.0)
 - [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) by Argmax (MIT)
 - [Whisper](https://huggingface.co/openai/whisper-large-v3) by OpenAI (Apache 2.0)
